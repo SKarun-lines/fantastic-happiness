@@ -1,0 +1,22 @@
+C:\Users\mulla\Downloads\
+CMD
+code .
+open terminal
+cd "C:\Users\mulla\Downloads\
+pip install cookiecutter
+cookiecutter https://github.com/drivendata/cookiecutter-data-science
+pip install uv
+uv
+uv init cost_analytics  
+cd cost_analytics
+uv venv --python 3.14.4 
+.venv\Scripts\activate
+uv add ipykernel jupyter 
+uv run python -m ipykernel install --user --name=cost_analytics --display-name "Python (cost_analytics)"
+git init
+git remote add origin https://github.com/SKarun-lines/fantastic-happiness.git
+git add .
+git commit -m "Initial commit of project files"
+git pull origin main --allow-unrelated-histories
+git branch -M main
+git push -u origin main
